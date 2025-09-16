@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>نظام قبول طلبة الدكتوراه – كلية الهندسة | جامعة وادي الشاطئ</title>
+<meta property="og:title" content="نظام قبول طلبة الدكتوراه – كلية الهندسة | جامعة وادي الشاطئ">
+<meta property="og:description" content="صفحة الوصول الرسميّة إلى بوابات: الطالب، المشرف، والاستعلام. سجّل واحتفظ برقم التتبع للاستعلام عن حالتك.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="REPLACE_WITH_DEPLOYED_URL">
+<meta property="og:image" content="https://placehold.co/1200x630/0E4E8A/FFFFFF?text=Engineering+College">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@700&family=Tajawal:wght@400;700;800&display=swap');
+:root {
+  --primary: #042f4c;
+  --student-btn: #1e75b2;
+  --supervisor-btn: #1f9457;
+  --no-btn: #f39c12;
+  --text: #333333;
+  --muted: #7f8c8d;
+  --bg: #F8F9FA;
+  --card: #FFFFFF;
+  --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.15);
+  --inquiry-btn: #042f4c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #F1F1F1;
+    --muted: #BDBDBD;
+    --bg: #1A1A1A;
+    --card: #2B2B2B;
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.2);
+    --shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.4);
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'Tajawal', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+}
+.container {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 28px;
+}
+.header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 6px 0 24px 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.logo-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 28px 0;
+}
+.logo-bar .logo-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  box-shadow: var(--shadow-light);
+  object-fit: cover;
+}
+.brand {
+  font-family: 'Cairo', serif;
+  font-weight: 700;
+  font-size: 20px;
+  text-align: center;
+}
+.card {
+  background: var(--card);
+  border-radius: 20px;
+  box-shadow: var(--shadow-light);
+  padding: 36px;
+  text-align: center;
+}
+.card h1 {
+  font-family: 'Cairo', serif;
+  font-size: 26px;
+  margin: 0 0 16px 0;
+}
+.card p {
+  margin: 0 0 28px 0;
+  color: var(--muted);
+}
+.card-wide-text {
+  text-align: justify;
+  line-height: 1.9;
+  color: var(--text);
+  font-size: 17px;
+}
+.card-wide-text p {
+  margin-bottom: 24px;
+}
+.card-wide-text h2 {
+  font-family: 'Cairo', serif;
+  font-size: 20px;
+  text-align: center;
+  margin-top: 40px;
+  line-height: 1.6;
+}
+.actions {
+  display: grid;
+  gap: 18px;
+  margin-top: 28px;
+}
+a.btn, button.btn {
+  display: block;
+  text-decoration: none;
+  font-weight: 800;
+  padding: 20px 28px;
+  border-radius: 18px;
+  font-size: 19px;
+  box-shadow: var(--shadow-light);
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+a.btn:focus-visible, button.btn:focus-visible {
+  outline: 3px solid rgba(41, 128, 185, .7);
+  outline-offset: 3px;
+}
+a.btn:hover, button.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+  filter: brightness(1.1);
+}
+a.btn:active, button.btn:active {
+  transform: translateY(0px);
+  box-shadow: var(--shadow-light);
+  filter: brightness(0.9);
+}
+.btn-choice {
+  background: var(--primary);
+  color: #fff;
+}
+.btn-student {
+  background: var(--student-btn);
+  color: #fff;
+}
+.btn-supervisor {
+  background: var(--supervisor-btn);
+  color: #fff;
+}
+.btn-no {
+  background: var(--no-btn);
+  color: #fff;
+}
+.btn-status {
+  background: var(--warn);
+  color: var(--text);
+}
+.btn-inquiry {
+  background: var(--inquiry-btn);
+  color: #fff;
+}
+.footer {
+  margin-top: 24px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+.student-intro-text h3, .supervisor-intro-text h3, .student-intro-text h4, .supervisor-intro-text h4 {
+  font-family: 'Cairo', serif;
+}
+.student-intro-text p, .supervisor-intro-text p {
+    text-align: justify;
+    line-height: 1.9;
+    color: var(--text);
+    font-size: 17px;
+    margin-bottom: 24px;
+}
+</style>
+</head>
+<div class="container">
+    <div class="header" aria-label="الشعار والجهة">
+      <div class="brand">
+        وزارة التعليم العالي والبحث العلمي
+        <br>
+        جامعة وادي الشاطئ
+        <br>
+        كلية الهندسة
+      </div>
+    </div>
+
+    <!-- Intro Section -->
+    <section id="intro-section" class="card">
+      <div class="card-wide-text">
+        <p>منذ تأسيسها، رسّخت كلية الهندسة بجامعة وادي الشاطئ مكانتها كمؤسسة أكاديمية رائدة في الجنوب الليبي. لم يقتصر دورها على إعداد الكوادر الهندسية المؤهلة لمرحلة البكالوريوس فحسب، بل امتد طموحها ليشمل آفاقًا أوسع، مؤسّسةً بذلك لمرحلة جديدة من التميّز الأكاديمي المتقدم.</p>
+        <p>تجسيداً لهذا الطموح، بدأت الكلية في عام 2002 مسيرتها في الدراسات العليا، لتفتح آفاقاً جديدة أمام الخريجين لمواصلة تعليمهم العالي. مثّلت هذه الخطوة نقلة نوعية، حيث أسست لبيئة بحثية حيوية في منطقة كانت بأمس الحاجة إليها. ومع تزايد الحاجة إلى تعليم متعمق، اتخذ مجلس الكلية في عام 2023 قرارًا حاسمًا بإطلاق برامج الدكتوراه، بهدف توسيع نطاق الدراسات العليا وتقديم فرص حقيقية لحملة الماجستير لاستكمال مسيرتهم الأكاديمية في صرحهم الجامعي.</p>
+        <p>غير أن مسيرة التوسع لم تخلُ من التحديات، أبرزها محدودية الإمكانات المادية وتوافر فرص الإشراف. وفي محاولة لتجاوز هذه العقبات، صدر القرار الوزاري رقم (1470 لسنة 2024)، الذي أحدث نقلة نوعية للجامعات الليبية من خلال اعتماد مسار "الدكتوراه بالبحث فقط". هذا المسار الجديد قدّم مرونة أكبر في القبول، وفتح الباب أمام مشاركة أوسع لأعضاء هيئة التدريس في الإشراف، وخفف من الأعباء الإدارية. واستجابةً لهذه الفرصة، كانت جامعة وادي الشاطئ سبّاقة في تبني هذا التوجه، وسمحت لكلياتها باعتماد هذا المسار الرائد.</p>
+        <p>تتويجًا لهذه الجهود، تبنّت كلية الهندسة "النظام الإلكتروني للدكتوراه بالبحث فقط" (PhD by Research Only)، ليكون الأداة الأمثل لتبسيط وتنظيم عملية التسجيل والمتابعة. يوفّر هذا النظام للطلبة تجربة تقديم سلسة، ويتيح للمجلس العلمي للدراسات العليا بالقسم متابعة الطلبات بوضوح تام، كما يسهّل على المشرفين المشاركة بفعالية في العملية البحثية. وبذلك، يُرسّخ النظام بيئة أكاديمية مرنة وداعمة، تضع البحث العلمي في قلب العملية التعليمية، وتجعله محركًا حقيقيًا للتنمية يتجاوز كونه مجرد متطلب لنيل الدرجة العلمية.</p>
+        <h2>للبدء، من فضلك، حدد دورك في النظام.</h2>
+      </div>
+      <div class="actions">
+        <button class="btn btn-student" onclick="showSection('student-intro-section')" aria-label="طالب جديد">طالب جديد</button>
+        <button class="btn btn-supervisor" onclick="showSection('supervisor-intro-section')" aria-label="مشرف جديد">مشرف جديد</button>
+        <a class="btn btn-inquiry" href="https://script.google.com/a/macros/wau.edu.ly/s/AKfycbzKDQkVjVNTI9BHfzgvWOO0XCCBbxrnCD2Emu67GcOmSEMMZdO0al1NVmYfvHQJ20u1LQ/exec" target="_blank" rel="noopener" aria-label="الاستعلام عن حالة الطلب">الاستعلام عن حالة الطلب</a>
+      </div>
+    </section>
+
+    <!-- Student Intro Section -->
+    <section id="student-intro-section" class="card" style="display:none;">
+      <h1>مرحباً بك</h1>
+      <div class="student-intro-text">
+        <p>أهلاً بك في النظام الإلكتروني للتسجيل في برنامج الدكتوراه بالبحث فقط – كلية الهندسة، جامعة وادي الشاطئ. لقد صُمِّم هذا النظام ليُسهِّل على حاملي الماجستير التقدم ومتابعة إجراءات القبول بشكل شفاف ومنظم.</p>
+        <p>كيف تسير العملية؟</p>
+        <h3>1. تقديم الطلب</h3>
+        <p>تبدأ رحلتك بتعبئة نموذج التسجيل وإرفاق المستندات المطلوبة وفق النموذج المحدد.</p>
+        <h3>2. مراجعة القسم العلمي</h3>
+        <p>يُعرض طلبك على المجلس العلمي بالقسم الذي اخترته، وسيصلك الرد عبر البريد الإلكتروني الذي أدخلته في النظام.</p>
+        <h3>3. في حالة الموافقة المبدئية</h3>
+        <p>يُطلب منك الدخول عبر صفحة الاستعلام باستخدام **الرقم المرجعي** لطلبك. ستظهر أمامك قائمة بالعناوين المقترحة من المشرفين في البرنامج. يمكنك اختيار عنوان بحث، مع العلم أنه **قابل للتعديل** بالتنسيق مع المشرف شريطة أن لا يتغير مضمونه العلمي.</p>
+        <h3>4. اعتماد العنوان والتواصل مع المشرف</h3>
+        <p>بعد اختيارك، يقوم المجلس العلمي للقسم بمراجعة طلبك واستشارة المشرف صاحب العنوان. في حال الموافقة، يتم إعلامك رسميًا عبر بريدك الإلكتروني، مع تزويدك ببيانات المشرف الأكاديمي للتواصل المباشر وإعداد المقترح البحثي.</p>
+        <h3>5. المقررات والامتحان الشامل</h3>
+        <p>مع كل عنوان ستجد أسماء **ثلاثة مقررات** ستكون موضوع الامتحان الشامل. يُعقد الامتحان بعد **ثلاثة أشهر** من اعتماد العنوان بالقسم العلمي، ويشمل:</p>
+        <ul>
+            <li>عرضاً مرئياً لمقترح البحث.</li>
+            <li>امتحاناً تحريرياً.</li>
+            <li>مقابلة شفهية.</li>
+        </ul>
+        <h3>6. القبول النهائي</h3>
+        <p>في حال اجتياز الامتحان الشامل، تُسجل رسميًا كطالب دكتوراه في كلية الهندسة. عندها تسري عليك أحكام لائحة الدراسات العليا، والتي تنص على:</p>
+        <ul>
+            <li>تقديم **تقرير فصلي** عن سير البحث.</li>
+            <li>إنجاز الأطروحة خلال مدة لا تتجاوز **36 شهراً**.</li>
+            <li>نشر ثلاث أوراق علمية على الأقل، على أن تكون إحداها في مجلة علمية مفهرسة ضمن قواعد بيانات Scopus أو Web of Science.</li>
+        </ul>
+      </div>
+      <h2>بعد أن تعرفت على المراحل كاملة… هل أنت جاهز لبدء رحلتك نحو الدكتوراه؟ 🎓</h2>
+      <div class="actions">
+        <a class="btn btn-student" href="https://script.google.com/a/macros/feng.wau.edu.ly/s/AKfycbzEYS4djGaz44V7njgoPJ2-h7apUB9agienvobUBvSWLS_ERPzEXScX_fXxvkTCJBwS/exec" target="_blank" rel="noopener" aria-label="أنا جاهز لبدء رحلتي نحو الدكتوراه">نعم، أنا جاهز 🎓</a>
+        <button class="btn btn-no" onclick="showSection('intro-section')" aria-label="لا، شكراً">لا، شكراً</button>
+      </div>
+    </section>
+
+    <!-- Supervisor Intro Section -->
+    <section id="supervisor-intro-section" class="card" style="display:none;">
+        <h1>أهلاً وسهلاً بكم</h1>
+        <div class="supervisor-intro-text">
+            <p>أهلاً وسهلاً بكم في النظام الإلكتروني لتسجيل المشرفين الأكاديميين في برنامج الدكتوراه بالبحث فقط – كلية الهندسة، جامعة وادي الشاطئ.</p>
+            <p>تثمّن الكلية عاليًا رغبتكم في الانضمام إلى فريقها الأكاديمي، ومشاركتنا في خدمة الطالب والوطن من خلال دعم البحث العلمي وتطوير مسيرة الدراسات العليا.</p>
+            <p>يُعد الإشراف الأكاديمي ركيزة أساسية في أي برنامج دكتوراه، إذ يوفّر للطالب التوجيه العلمي والخبرة البحثية التي يحتاجها في رحلته. وفي ظل الوضع الراهن في ليبيا، حيث تتزايد أعداد الراغبين في الدراسات العليا مقابل محدودية الإمكانات، يصبح من الضروري مشاركة الجميع في هذه المسؤولية من أجل بناء جيل قادر على الإسهام في المعرفة والتنمية.</p>
+            <h3>كيف تسير العملية؟</h3>
+            <h4>التسجيل</h4>
+            <p>يقوم المشرف بتعبئة نموذج الانضمام عبر الرابط المخصص، وإرفاق المستندات المطلوبة وفق النموذج.</p>
+            <h4>المقترحات البحثية</h4>
+            <p>يتوجب على المشرف إدراج مقترح واحد على الأقل لعنوان بحثي، ويمكنه تقديم أكثر من عنوان إذا رغب.</p>
+            <p>مع كل عنوان مقترح، يجب تحديد ثلاثة مقررات أو مجالات مرتبطة ارتباطًا وثيقًا بالعنوان، ليقدّم الطالب فيها امتحانه الشامل لاحقًا.</p>
+            <h4>المراجعة والاعتماد</h4>
+            <p>يقوم المجلس العلمي للقسم بمراجعة طلب الانضمام ومقترحات العناوين المقدمة.</p>
+            <p>في حالة الموافقة، سيتم إعلامكم رسميًا عبر البريد الإلكتروني.</p>
+            <h4>إتاحة العناوين للطلبة</h4>
+            <p>بعد الاعتماد، تصبح عناوينكم متاحة أمام الطلبة المتقدمين لبرنامج الدكتوراه بالقسم العلمي.</p>
+            <p>كما سيكون رئيس المجلس العلمي على تواصل معكم بشأن أي مستجدات أو ترتيبات إضافية تخص الإشراف.</p>
+        </div>
+        <h2>بعد أن تعرّفت على خطوات الانضمام ودورك في البرنامج… هل أنت مستعد للتسجيل في النظام؟</h2>
+        <div class="actions">
+            <a class="btn btn-supervisor" href="https://script.google.com/a/macros/feng.wau.edu.ly/s/AKfycbyPqQiUL9gpXQ-bjQklPr8ymaj7x6rD2QGA3PDafxB-XhSsJu8H1Ypyy1n0z8Kx2ccIaw/exec" target="_blank" rel="noopener" aria-label="أنا مستعد للتسجيل">نعم، أنا مستعد</a>
+            <button class="btn btn-no" onclick="showSection('intro-section')" aria-label="لا، شكراً">لا، شكراً</button>
+        </div>
+    </section>
+
+    <!-- Supervisor Section (Old) -->
+    <section id="supervisor-section" class="card" style="display:none;">
+      <h1>🚀 نظام كلية الهندسة الإلكتروني لبرامج الدكتوراه بالبحث فقط</h1>
+      <p>مرحباً بك، عزيزي المشرف الجديد. يمكنك الوصول إلى بوابة المشرفين عبر الرابط أدناه.</p>
+      <div class="actions">
+        <a class="btn btn-supervisor" href="https://REPLACE_WITH_SUPERVISOR_FORM_EXEC_URL" target="_blank" rel="noopener" aria-label="الانتقال إلى بوابة المشرف">بوابة المشرف</a>
+      </div>
+    </section>
+
+    <div class="footer">جميع الحقوق محفوظة © كلية الهندسة – جامعة وادي الشاطئ، 2025</div>
+  </div>
+
+  <script>
+    function showSection(sectionId) {
+      document.getElementById('intro-section').style.display = 'none';
+      document.getElementById('student-intro-section').style.display = 'none';
+      document.getElementById('supervisor-intro-section').style.display = 'none';
+      document.getElementById('supervisor-section').style.display = 'none';
+      
+      document.getElementById(sectionId).style.display = 'block';
+    }
+  </script>
+</body>
+</html>
